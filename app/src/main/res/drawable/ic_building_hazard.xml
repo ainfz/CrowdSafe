@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- White background block for contrast -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M2,3H22V21H2V3Z" />
+    <!-- Orange building outline/shape -->
+    <path
+        android:fillColor="#EF6C00"
+        android:pathData="M12,7V3H2V21H22V7H12M10,19H4V17H10V19M10,15H4V13H10V15M10,11H4V9H10V11M10,7H4V5H10V7M20,19H12V9H20V19M18,11H14V13H18V11M18,15H14V17H18V15Z" />
+</vector>

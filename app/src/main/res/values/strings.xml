@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CrowdSafe</string>
+    <string name="title_activity_about">About CrowdSafe</string>
+    <string name="report_hazard">Report Hazard</string>
+    <string name="about">About</string>
+    <string name="hazard_type_road">Road Hazard</string>
+    <string name="hazard_type_env">Environmental Hazard</string>
+    <string name="hazard_type_building">Building Hazard</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="cancel">Cancel</string>
+    <string name="hazard_description_hint">Enter hazard description...</string>
+    <string name="developers_info">Developed by:\nProgramme Code: CD251\nMUHAMMED HAZIQ BIN MUHAMMED HADTHA (2024963045)\nNURULAIN BINTI MOHD FADZIR (2024757553)\nANIS SURAYA BINTI KAMARUZZAMAN (2024545181)\nNUR SORFINA BINTI RAZALI (2024960089)</string>
+    <string name="copyright_statement">© 2026 CrowdSafe. All rights reserved.</string>
+    <string name="website_url">https://github.com/example/crowdsafe</string>
+</resources>
